@@ -1,0 +1,14 @@
+# leptos-stale-indicator
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [leptos-stale-indicator](https://docs.rs/leptos-stale-indicator): v?, 
+
+## Docs
+
+- [leptos-stale-indicator site](https://leptos-stale-indicator.wyattau.com/)
+- [Source](https://github.com/WyattAu/leptos-stale-indicator)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
