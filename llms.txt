@@ -1,10 +1,10 @@
 # leptos-stale-indicator
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Data freshness indicator for Leptos: shows LIVE/DATA STALE status based on fetch timestamps. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [leptos-stale-indicator](https://docs.rs/leptos-stale-indicator): v?, 
+- [leptos-stale-indicator](https://docs.rs/leptos-stale-indicator): v0.1.1, Data freshness indicator for Leptos: shows LIVE/DATA STALE status based on fetch timestamps
 
 ## Docs
 
